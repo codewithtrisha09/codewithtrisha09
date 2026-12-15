@@ -1,19 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,35:161B33,70:35205F,100:00D9FF&text=TRISHA%20SHETTY&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=AI%20%26%20ML%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20COMPUTER%20VISION&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Trisha Shetty developer banner"/>
+# Hi, I'm Trisha Shetty
 
-### `building ideas into intelligent applications`
+### Building ideas into intelligent applications
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Agentic+AI+%26+Software+Engineering;Machine+Learning+%26+Data+Science;Computer+Vision+%26+Intelligent+Applications;Learning+by+building." alt="Animated introduction"/>
+**AI & ML · Agentic AI · Software Engineering · Computer Vision**
 
-**B.Tech Computer Science & Engineering (AI & ML)**  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Build.+Test.+Evaluate.+Improve.;Learning+by+building;Turning+ideas+into+applications" alt="Developer introduction"/>
+
+**B.Tech Computer Science & Engineering (AI & ML)**
+
 Manipal Institute of Technology, Manipal
 
-<p>
-<a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/trisha-shetty-057a5836a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:trishashetty9099@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
 
 <img src="https://komarev.com/ghpvc/?username=codewithtrisha09&style=flat&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
 
