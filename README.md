@@ -1,123 +1,220 @@
-
 <div align="center">
 
-# Hi, I'm Trisha Shetty 👋
-### B.Tech CSE (AI & ML) · Manipal Institute of Technology
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,35:161B33,70:35205F,100:00D9FF&text=TRISHA%20SHETTY&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=AI%20%26%20ML%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20COMPUTER%20VISION&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Trisha Shetty developer banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Machine+Learning+%26+Data+Science;Computer+Vision+%26+AI+Applications;Aspiring+Software+Engineer;Building+Practical%2C+Data-Driven+Solutions" alt="Typing SVG" />
+### `building ideas into intelligent applications`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Agentic+AI+%26+Software+Engineering;Machine+Learning+%26+Data+Science;Computer+Vision+%26+Intelligent+Applications;Learning+by+building." alt="Animated introduction"/>
+
+**B.Tech Computer Science & Engineering (AI & ML)**  
+Manipal Institute of Technology, Manipal
 
 <p>
-  <a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/trisha-shetty-057a5836a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:trishashetty9099@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/trisha-shetty-057a5836a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:trishashetty9099@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=codewithtrisha09&style=flat&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## `01 / ABOUT ME`
 
-I'm a Computer Science undergraduate specializing in **Artificial Intelligence and Machine Learning** at Manipal Institute of Technology. I enjoy turning ideas into practical applications by combining machine learning, computer vision, data analysis, and full-stack development.
+I'm a Computer Science undergraduate specialising in
+Artificial Intelligence and Machine Learning at
+Manipal Institute of Technology.
 
-- 🔭 Building AI-powered applications and data-driven systems
-- 🧠 Exploring machine learning, computer vision, model evaluation, and optimization
-- 💻 Developing software using Python, Java, React, and backend technologies
-- 📊 Working with data processing, visualization, and predictive modeling
-- 🚀 Strengthening DSA, problem-solving, and software engineering fundamentals
+I enjoy building applications that connect intelligent
+algorithms with practical software engineering.
+
+My interests span agentic AI, machine learning,
+computer vision, data science and full-stack development.
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Trisha Shetty"
+        self.education = "B.Tech CSE (AI & ML)"
+        self.university = "MIT Manipal"
+        self.interests = [
+            "Agentic AI",
+            "Software Engineering",
+            "Machine Learning",
+            "Computer Vision",
+            "Data Science"
+        ]
+
+    def approach(self):
+        return "Build. Test. Evaluate. Improve."
+
+    def current_focus(self):
+        return [
+            "Reliable AI systems",
+            "Data structures and algorithms",
+            "Backend engineering",
+            "System design"
+        ]
+```
+
+I believe a good project is not just about making
+something work, but understanding why it works,
+testing its limitations and improving it deliberately.
 
 ---
 
-## 🐍 My Contribution Snake
+## `02 / FEATURED ENGINEERING PROJECT`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake.svg" />
-</picture>
+# RepoMedic
+
+### AI-Powered Repository Debugging & Test-Driven Repair Agent
+
+<img src="https://img.shields.io/badge/Release-v0.7.1-7C3AED?style=flat-square" alt="Version"/>
+<img src="https://img.shields.io/badge/Tests-28%20Passed-22C55E?style=flat-square" alt="Tests"/>
+<img src="https://img.shields.io/badge/Synthetic%20Benchmark-19%2F20-00D9FF?style=flat-square" alt="Benchmark"/>
+<img src="https://img.shields.io/badge/License-MIT-EAB308?style=flat-square" alt="License"/>
+
+<a href="https://github.com/codewithtrisha09/RepoMedic">
+<img src="https://raw.githubusercontent.com/codewithtrisha09/RepoMedic/main/docs/screenshots/multi-file-repair.png" width="90%" alt="RepoMedic multi-file code review"/>
+</a>
+
+</div>
+
+RepoMedic is a full-stack AI software engineering
+workbench that investigates Python repository bugs,
+generates structured repair proposals and verifies
+approved changes through automated testing.
+
+### Engineering Highlights
+
+- AST-based repository intelligence and source retrieval.
+- LangGraph-based proposal orchestration.
+- Google Gemini-powered root-cause analysis.
+- Single-file and multi-file patch generation.
+- Human-in-the-loop patch approval.
+- Deterministic patch validation.
+- Real pytest execution against trusted synthetic fixtures.
+- Bounded retries and persistent task management.
+- Interactive code diffs and downloadable patch bundles.
+- Timestamped execution history.
+- Offline scripted demonstration mode.
+
+### Experimental Evaluation
+
+| Configuration | Final Success |
+|---|---:|
+| Issue description + signatures | 85% |
+| Source context | 90% |
+| Source context + iterative test feedback | **95%** |
+
+The experiment included 20 authored synthetic Python
+cases, 60 comparative evaluations and 63 recorded
+generation attempts.
+
+The iterative configuration resolved all four multi-file
+benchmark cases and recovered from an initially incorrect
+AI-generated repair using failed-check feedback.
+
+> These results describe one controlled synthetic trial
+> using a standalone benchmark harness, not general
+> real-world software repair accuracy.
+
+**Technology Stack**
+
+`Python` `FastAPI` `LangGraph` `Gemini API`
+`React` `TypeScript` `SQLite` `pytest`
+
+<div align="center">
+
+<a href="https://github.com/codewithtrisha09/RepoMedic"><img src="https://img.shields.io/badge/Explore_RepoMedic-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic repository"/></a>
+<a href="https://github.com/codewithtrisha09/RepoMedic/blob/main/benchmarks/README.md"><img src="https://img.shields.io/badge/Benchmark_Results-0891B2?style=for-the-badge&logoColor=white" alt="Benchmark results"/></a>
+<a href="https://github.com/codewithtrisha09/RepoMedic/blob/main/docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Architecture-334155?style=for-the-badge&logoColor=white" alt="Architecture documentation"/></a>
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## `03 / PROJECT COLLECTION`
 
-### Languages
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-
-### Machine Learning & Data Science
-
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
-
-### Computer Vision
-
-<img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLOv8"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/> <img src="https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe"/> <img src="https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Tesseract OCR"/>
-
-### Web & Backend
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-
-### Databases & Developer Tools
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-
----
-
-## 🚀 Featured Projects
+### Full-Stack Development & Applied AI
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ ScamShield
+### ScamShield
 
-**AI-Assisted Scam Detection**
+**AI-Assisted Recruitment Scam Analysis**
 
-Combines rule-based risk scoring with ML-assisted information extraction to help assess potentially fraudulent job and internship postings through a browser extension and web application.
+A full-stack web application and Chrome extension
+that helps users assess potentially fraudulent
+job and internship offers.
+
+- Explainable risk scoring.
+- Gemini-assisted information extraction.
+- Domain-age and company-report analysis.
+- Resume-to-job matching.
+- Docker-based setup and GitHub Actions.
 
 `React` `Node.js` `Express` `MongoDB`
+`Gemini` `Docker`
 
-<a href="https://github.com/codewithtrisha09/scam-shield"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="ScamShield repository"/></a>
+[Explore repository](https://github.com/codewithtrisha09/scam-shield)
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 CareBridge
+### CareBridge
 
-**Healthcare Report Management & Analysis**
+**AI-Assisted Healthcare Report Management**
 
-A full-stack platform integrating document processing, OCR, computer vision, and authentication to organize and analyze healthcare reports.
+A full-stack healthcare application combining
+document processing, OCR and AI-generated
+report summaries.
 
-`React` `Node.js` `MongoDB` `Tesseract.js` `YOLOv8` `JWT`
+- Medical report organisation.
+- OCR-assisted text extraction.
+- Plain-language report summaries.
+- Medication reminders.
+- JWT authentication.
 
-<a href="https://github.com/codewithtrisha09/CareBridge"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="CareBridge repository"/></a>
+`React` `Node.js` `MongoDB`
+`Gemini` `Tesseract.js`
+
+[Explore repository](https://github.com/codewithtrisha09/CareBridge)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌸 SheCARE
+### SheCARE
 
 **Women's Health Education Platform**
 
-A responsive web application designed to make women's health information more accessible through a clear, user-friendly interface.
+A responsive web application designed to make
+women's health information more accessible
+through a clear, user-friendly interface.
 
 `React` `Vite` `JavaScript` `CSS`
 
-<a href="https://github.com/codewithtrisha09/sheCARE"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="SheCARE repository"/></a>
+[Explore repository](https://github.com/codewithtrisha09/sheCARE)
 
 </td>
 <td width="50%" valign="top">
 
-### 🏨 Hotel Management System
+### Hotel Management System
 
 **JavaFX Desktop Application**
 
-A desktop application demonstrating object-oriented programming, GUI development, and application-level data management.
+A desktop application demonstrating
+object-oriented programming, graphical
+interface development and application-level
+data management.
 
 `Java` `JavaFX` `OOP`
 
@@ -125,39 +222,127 @@ A desktop application demonstrating object-oriented programming, GUI development
 </tr>
 </table>
 
----
-
-## 📊 Machine Learning & Data Science Projects
+### Computer Vision & Intelligent Interfaces
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 💳 CrediFraud
+### VisionPlot
 
-**Adaptive Credit Card Fraud Detection**
+**Automated Graph Digitization**
 
-Explores fraud detection under severe class imbalance and evolving transaction patterns using the ULB credit card fraud dataset.
+Transforms graph images into structured X-Y
+datasets using computer vision and coordinate
+calibration.
 
-- Compares multiple classification algorithms.
-- Explores SMOTE-based class imbalance handling.
-- Investigates concept drift.
-- Includes a Streamlit risk assessment interface.
+- Image preprocessing and enhancement.
+- Axis detection and OCR.
+- Curve extraction and adaptive sampling.
+- Pixel-to-coordinate mapping.
+- Polynomial fitting and CSV export.
+- R², RMSE and MAE evaluation.
 
-**Dataset:** 284,807 transactions, including 492 fraudulent transactions.
+`Python` `OpenCV` `NumPy` `Pandas`
+`Tesseract` `Streamlit`
 
-`Python` `Scikit-learn` `XGBoost` `SMOTE` `Streamlit`
-
-<a href="https://github.com/codewithtrisha09/CreditCardFraudDetection"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="CrediFraud repository"/></a>
+[Explore repository](https://github.com/codewithtrisha09/VisionPlot)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎗️ Breast Cancer Prediction
+### MudraLens
+
+**Bharatanatyam Mudra Recognition**
+
+Combines Indian classical dance with computer
+vision through machine learning-based
+hand gesture recognition.
+
+- Real-time webcam input.
+- MediaPipe hand-landmark extraction.
+- Gesture classification.
+- Prediction confidence display.
+- Flask-based interface.
+
+`Python` `OpenCV` `MediaPipe`
+`Scikit-learn` `Flask`
+
+[Explore repository](https://github.com/codewithtrisha09/mudra_detector)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AirSlice
+
+**Gesture-Controlled Interactive Game**
+
+A webcam-based game that translates hand
+and finger movements into real-time slicing
+interactions.
+
+`Python` `OpenCV` `MediaPipe` `NumPy`
+
+[Explore repository](https://github.com/codewithtrisha09/Fruit_Ninja)
+
+</td>
+<td width="50%" valign="top">
+
+### Computer Vision Experiments
+
+**Image Processing & Visual Recognition**
+
+Practical exploration of image enhancement,
+filtering, segmentation, feature extraction
+and object detection.
+
+`Python` `OpenCV` `YOLO`
+`Image Processing`
+
+</td>
+</tr>
+</table>
+
+### Machine Learning & Data Science
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### CrediFraud
+
+**Adaptive Credit Card Fraud Detection**
+
+Explores fraudulent transaction classification
+under severe class imbalance and evolving
+transaction patterns.
+
+- Classification algorithm comparison.
+- SMOTE-based imbalance handling.
+- Concept drift investigation.
+- Streamlit risk assessment interface.
+
+**Dataset:** 284,807 transactions, including
+492 fraudulent transactions.
+
+`Python` `Scikit-learn` `XGBoost`
+`SMOTE` `Streamlit`
+
+[Explore repository](https://github.com/codewithtrisha09/CreditCardFraudDetection)
+
+</td>
+<td width="50%" valign="top">
+
+### Breast Cancer Prediction
 
 **Machine Learning Classification**
 
-Explores predictive modeling and classification techniques for breast cancer data, focusing on data preparation, model training, and evaluation.
+Explores predictive modelling and classification
+techniques for breast cancer data, focusing
+on data preparation, model training and
+evaluation.
 
 `Python` `Pandas` `Scikit-learn`
 
@@ -166,93 +351,29 @@ Explores predictive modeling and classification techniques for breast cancer dat
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 Netflix Data Analysis
+### Netflix Data Analysis
 
 **Exploratory Data Analysis**
 
-Explores Netflix content data to identify trends, distributions, and patterns through data cleaning, statistical analysis, and visualization.
+Analyses Netflix content data to identify
+trends, distributions and patterns through
+data cleaning and visualisation.
 
 `Python` `Pandas` `NumPy` `Matplotlib`
 
 </td>
 <td width="50%" valign="top">
 
-### 📉 Data Analysis & Visualization
+### Data Analysis & Visualisation
 
 **Exploratory Analytics**
 
-Applying data cleaning, exploratory data analysis, statistical summaries, and visualization to discover patterns and communicate insights from datasets.
+Explores data cleaning, statistical summaries
+and visual storytelling to discover and
+communicate insights from datasets.
 
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
-
-</td>
-</tr>
-</table>
-
----
-
-## 👁️ Computer Vision Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 VisionPlot
-
-**Graph Digitization with Computer Vision**
-
-Transforms graph images into structured X–Y datasets using image preprocessing, edge detection, morphological operations, Hough Transform, OCR, and coordinate calibration.
-
-**Key Features**
-- Graph image preprocessing and enhancement.
-- Axis detection and coordinate calibration.
-- Curve extraction and pixel-to-coordinate mapping.
-- CSV export of extracted numerical data.
-- Linear, quadratic, and cubic curve fitting.
-- Model evaluation using R², RMSE, and MAE.
-
-`Python` `OpenCV` `Tesseract OCR` `NumPy` `Pandas` `Streamlit` `Matplotlib`
-
-<a href="https://github.com/codewithtrisha09/VisionPlot"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="VisionPlot repository"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🙏 MudraLens
-
-**Bharatanatyam Hand Gesture Recognition**
-
-Explores hand-landmark extraction and machine learning-based classification to recognize Bharatanatyam mudras from image data.
-
-`Python` `OpenCV` `MediaPipe` `Scikit-learn`
-
-<a href="https://github.com/codewithtrisha09/mudra_detector"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="MudraLens repository"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🍉 AirSlice
-
-**Real-Time Gesture-Controlled Game**
-
-Uses webcam-based hand tracking to translate finger movements into in-game slicing interactions, combining computer vision with interactive gameplay.
-
-`Python` `OpenCV` `MediaPipe` `NumPy`
-
-<a href="https://github.com/codewithtrisha09/Fruit_Ninja"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github" alt="AirSlice repository"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 Computer Vision Experiments
-
-**Image Processing & Visual Recognition**
-
-Explores image enhancement, filtering, segmentation, feature extraction, and object detection through practical computer vision workflows.
-
-`Python` `OpenCV` `YOLO` `Image Processing`
+`Python` `Pandas` `NumPy`
+`Matplotlib` `Seaborn`
 
 </td>
 </tr>
@@ -260,32 +381,146 @@ Explores image enhancement, filtering, segmentation, feature extraction, and obj
 
 ---
 
+## `04 / TECHNOLOGY STACK`
 
-## 🌱 Currently Learning
+### Programming Languages
 
-`Data Structures & Algorithms` · `Advanced Machine Learning` · `Computer Vision` · `React` · `REST APIs` · `Software Engineering` · `System Design`
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Programming languages"/>
+
+<img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+
+</div>
+
+### Agentic AI & Intelligent Systems
+
+![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langchain&logoColor=00D9FF)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![AST](https://img.shields.io/badge/Python_AST-334155?style=for-the-badge&logo=python&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM_Integration-0891B2?style=for-the-badge)
+
+### Machine Learning & Data Science
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+### Computer Vision
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Tesseract](https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge)
+
+### Frontend & Backend
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,nodejs,express,fastapi,flask&theme=dark" alt="Frontend and backend technologies"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite&theme=dark" alt="Databases"/>
+
+### Engineering & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vscode&theme=dark" alt="Developer tools"/>
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 
 ---
 
-## 🏆 Certifications & Learning
+## `05 / ENGINEERING MINDSET`
 
-- Google Data Analytics Professional Certificate 
-- IBM Databases and SQL for Data Science
-- Stanford Machine Learning Specialization
-- Active Contributor in GSSOC
+```mermaid
+flowchart LR
+    A[Explore a problem] --> B[Design a solution]
+    B --> C[Build]
+    C --> D[Test]
+    D --> E[Evaluate]
+    E --> F[Improve]
+    F --> C
+    E --> G[Document and share]
+```
+
+My approach to building software:
+
+| Principle | Approach |
+|---|---|
+| Practicality | Build around meaningful problems |
+| Reliability | Test behaviour instead of assuming correctness |
+| Evaluation | Measure results and understand failures |
+| Transparency | Document limitations and trade-offs |
+| Simplicity | Avoid unnecessary architectural complexity |
+| Growth | Learn through iterative implementation |
 
 ---
 
-## 📊 GitHub Statistics
+## `06 / CURRENT LEARNING`
+
+- Data Structures and Algorithms
+- Agentic AI and reliable LLM workflows
+- Advanced Machine Learning
+- Computer Vision
+- Backend Engineering and REST APIs
+- Software Testing and System Design
+
+---
+
+## `07 / EDUCATION & CERTIFICATIONS`
+
+### Education
+
+**Manipal Institute of Technology, Manipal**
+
+B.Tech in Computer Science and Engineering
+(Artificial Intelligence & Machine Learning)
+
+2024 – 2028
+
+### Certifications
+
+| Certification | Organisation |
+|---|---|
+| Machine Learning Specialization | DeepLearning.AI / Stanford Online |
+| Google Data Analytics Professional Certificate | Google |
+| Databases and SQL for Data Science with Python | IBM |
+| Breast Cancer Prediction Guided Project | Coursera |
+
+### Community & Leadership
+
+- Management Committee Member — Finova, MIT Manipal.
+- Previously Working Committee Member — Finova.
+- GirlScript Summer of Code contributor.
+
+---
+
+## `08 / GITHUB ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=codewithtrisha09&show_icons=true&theme=default&hide_border=true&count_private=true" height="170" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithtrisha09&layout=compact&hide_border=true&theme=default" height="170" alt="Most used programming languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=codewithtrisha09&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithtrisha09&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used programming languages"/>
 
-<br/>
+<img width="70%" src="https://streak-stats.demolab.com?user=codewithtrisha09&hide_border=true&background=0D1117&ring=7C3AED&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 
-<img src="https://streak-stats.demolab.com/?user=codewithtrisha09&hide_border=true" alt="GitHub contribution streak"/>
+</div>
+
+### Contribution Trail
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake.svg"/>
+<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/codewithtrisha09/codewithtrisha09/output/github-snake.svg"/>
+</picture>
 
 </div>
 
@@ -293,14 +528,16 @@ Explores image enhancement, filtering, segmentation, feature extraction, and obj
 
 <div align="center">
 
-## 📬 Let's Connect
+## `LET'S CONNECT`
 
-<a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+**Have an interesting idea? Let's build something useful.**
+
+<a href="https://github.com/codewithtrisha09"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/trisha-shetty-057a5836a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:trishashetty9099@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:trishashetty9099@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-### Building practical solutions. Learning continuously. 🚀
+*Learning constantly. Building deliberately. Shipping iteratively.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2F80ED&height=100&section=footer" alt="Decorative footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:00D9FF,45:35205F,100:0D1117" width="100%" alt="Decorative footer"/>
 
 </div>
