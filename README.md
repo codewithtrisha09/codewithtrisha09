@@ -4,9 +4,9 @@
 
 ### Building ideas into intelligent applications
 
-**AI & ML · Agentic AI · Software Engineering · Computer Vision**
+**AI & ML · Agentic AI · High-Performance Computing · Software Engineering · Computer Vision**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Build.+Test.+Evaluate.+Improve.;Learning+by+building;Turning+ideas+into+applications" alt="Developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Build.+Test.+Evaluate.+Improve.;Engineering+intelligent+systems;From+algorithms+to+applications;Learning+by+building" alt="Developer introduction"/>
 
 **B.Tech Computer Science & Engineering (AI & ML)**
 
@@ -32,7 +32,12 @@ I enjoy building applications that connect intelligent
 algorithms with practical software engineering.
 
 My interests span agentic AI, machine learning,
+high-performance computing, GPU programming,
 computer vision, data science and full-stack development.
+
+I particularly enjoy developing systems that combine
+algorithmic efficiency, intelligent decision-making
+and practical software engineering.
 
 ```python
 class Developer:
@@ -44,6 +49,8 @@ class Developer:
             "Agentic AI",
             "Software Engineering",
             "Machine Learning",
+            "High-Performance Computing",
+            "GPU Programming",
             "Computer Vision",
             "Data Science"
         ]
@@ -54,6 +61,8 @@ class Developer:
     def current_focus(self):
         return [
             "Reliable AI systems",
+            "Parallel algorithms",
+            "Performance engineering",
             "Data structures and algorithms",
             "Backend engineering",
             "System design"
@@ -66,7 +75,7 @@ testing its limitations and improving it deliberately.
 
 ---
 
-## `02 / FEATURED ENGINEERING PROJECT`
+## `02 / FEATURED ENGINEERING PROJECTS`
 
 <div align="center">
 
@@ -134,6 +143,143 @@ AI-generated repair using failed-check feedback.
 <a href="https://github.com/codewithtrisha09/RepoMedic"><img src="https://img.shields.io/badge/Explore_RepoMedic-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic repository"/></a>
 <a href="https://github.com/codewithtrisha09/RepoMedic/blob/main/benchmarks/README.md"><img src="https://img.shields.io/badge/Benchmark_Results-0891B2?style=for-the-badge&logoColor=white" alt="Benchmark results"/></a>
 <a href="https://github.com/codewithtrisha09/RepoMedic/blob/main/docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Architecture-334155?style=for-the-badge&logoColor=white" alt="Architecture documentation"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
+# BioAlign-HPC
+
+### Intelligent High-Performance Biological Sequence Alignment Framework
+
+<img src="https://img.shields.io/badge/Version-V5-7C3AED?style=flat-square" alt="Version"/>
+<img src="https://img.shields.io/badge/Core_Tests-2048%2F2048-22C55E?style=flat-square" alt="Correctness"/>
+<img src="https://img.shields.io/badge/CUDA-NVIDIA_Tesla_T4-76B900?style=flat-square" alt="GPU"/>
+<img src="https://img.shields.io/badge/Deployment-Live-FF4B4B?style=flat-square" alt="Deployment"/>
+
+<a href="https://bioalign-hpc.streamlit.app">
+<img src="https://img.shields.io/badge/Try_Live_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live application"/>
+</a>
+
+<a href="https://github.com/codewithtrisha09/BioAlign-HPC">
+<img src="https://raw.githubusercontent.com/codewithtrisha09/BioAlign-HPC/main/V3/results/graphs/final_gpu_optimization.png" width="85%" alt="BioAlign-HPC GPU performance evaluation"/>
+</a>
+
+</div>
+
+BioAlign-HPC is a heterogeneous computing framework
+for exact local DNA and protein sequence alignment,
+combining high-performance computing, biological
+algorithms, machine learning and interactive
+software engineering.
+
+Developed through five iterative versions, progressing
+from a parallel computing mini-project to a deployed
+bioinformatics application.
+
+### Engineering Highlights
+
+- Smith-Waterman alignment with Gotoh affine gap penalties.
+- BLOSUM62 and PAM250 biological substitution matrices.
+- Full sequence traceback and biological alignment metrics.
+- CUDA GPU acceleration and coalesced memory access.
+- OpenMP parallel database search.
+- AVX2 inter-sequence SIMD acceleration.
+- Length-aware GPU workload scheduling.
+- CUDA launch configuration tuning.
+- Adaptive GPU memory budgeting.
+- Memory-efficient compact traceback.
+- ML-based runtime prediction and backend selection.
+- Hardware-aware execution and CPU fallback.
+- FastAPI REST API and interactive Streamlit application.
+- Resumable benchmarking and verified checkpoints.
+
+### Experimental Evaluation
+
+| Metric | Measured Result |
+|---|---:|
+| Core reference correctness tests | **2048/2048** |
+| Compact traceback validation | 900/900 |
+| GPU kernel speedup from length-aware optimization | **Up to 1.50x** |
+| GPU DP workspace reduction | **Up to 82.55%** |
+| ML regression models evaluated | 4 |
+| Initial runtime benchmark measurements | 192 |
+| Initial workload configurations | 24 |
+| Independent scheduler evaluation workloads | 8 |
+| Independent alignment correctness | 100% |
+
+Experiments were conducted using Google Colab with
+an NVIDIA Tesla T4 GPU and Intel Xeon CPU.
+
+### System Architecture
+
+```mermaid
+flowchart TD
+    A[FASTA Input] --> B[Input Validation]
+    B --> C[Workload Feature Extraction]
+    C --> D[Execution Scheduler]
+    D --> E[Scalar CPU]
+    D --> F[OpenMP]
+    D --> G[AVX2 SIMD]
+    D --> H[CUDA GPU]
+    E --> I[Ranked Alignment Scores]
+    F --> I
+    G --> I
+    H --> I
+    I --> J[Compact Traceback]
+    J --> K[Biological Metrics]
+    K --> L[Streamlit Application]
+    K --> M[REST API and Reports]
+```
+
+### Machine Learning & Adaptive Scheduling
+
+Evaluated Linear Regression, Decision Tree,
+Random Forest and Gradient Boosting using
+workload-grouped cross-validation and scheduling regret.
+
+| Metric | Result |
+|---|---:|
+| Selected model | Linear Regression |
+| Independent backend selection accuracy | 50% |
+| Mean scheduling regret | 14.96% |
+| Mean ML inference time | 15.04 ms |
+| Estimated speedup including scheduling overhead vs static SIMD | 0.955x |
+
+The experimental ML scheduler maintained alignment
+correctness but did not outperform static SIMD on
+independent workloads. Performance mode therefore
+remains the default execution strategy.
+
+### Live Application
+
+- DNA and protein FASTA sequence uploads.
+- Ranked biological sequence search.
+- Sequence identity and coverage analysis.
+- Interactive alignment visualisation.
+- Automatic and manual backend selection.
+- Predicted backend execution times.
+- Experimental performance dashboards.
+- Downloadable CSV and JSON reports.
+
+> Performance improvements are workload-specific.
+> The hosted demonstration uses CPU execution.
+> CUDA implementations and GPU benchmark results
+> are included in the repository.
+
+**Technology Stack**
+
+`C++` `CUDA` `OpenMP` `AVX2 SIMD` `Python`
+`Scikit-learn` `Biopython` `Parasail`
+`FastAPI` `Streamlit` `Plotly`
+
+<div align="center">
+
+<a href="https://github.com/codewithtrisha09/BioAlign-HPC"><img src="https://img.shields.io/badge/Explore_BioAlign--HPC-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://bioalign-hpc.streamlit.app"><img src="https://img.shields.io/badge/Launch_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
+<a href="https://github.com/codewithtrisha09/BioAlign-HPC/tree/main/V3/results"><img src="https://img.shields.io/badge/Benchmark_Results-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Benchmark Results"/></a>
 
 </div>
 
@@ -388,7 +534,7 @@ communicate insights from datasets.
 
 <div align="left">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark" alt="Programming languages"/>
 
 <img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 
@@ -402,6 +548,17 @@ communicate insights from datasets.
 ![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM_Integration-0891B2?style=for-the-badge)
 
+### High-Performance Computing & Systems Engineering
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![OpenMP](https://img.shields.io/badge/OpenMP-334155?style=for-the-badge)
+![AVX2](https://img.shields.io/badge/AVX2_SIMD-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![MPI](https://img.shields.io/badge/MPI-0891B2?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Biopython](https://img.shields.io/badge/Biopython-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Parasail](https://img.shields.io/badge/Parasail-7C3AED?style=for-the-badge)
+
 ### Machine Learning & Data Science
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -410,6 +567,7 @@ communicate insights from datasets.
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ### Computer Vision
 
@@ -434,6 +592,8 @@ communicate insights from datasets.
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-334155?style=for-the-badge&logo=gnu&logoColor=white)
 
 ---
 
@@ -457,6 +617,8 @@ My approach to building software:
 | Practicality | Build around meaningful problems |
 | Reliability | Test behaviour instead of assuming correctness |
 | Evaluation | Measure results and understand failures |
+| Efficiency | Optimise computation and resource utilisation |
+| Reproducibility | Preserve experiments, results and configurations |
 | Transparency | Document limitations and trade-offs |
 | Simplicity | Avoid unnecessary architectural complexity |
 | Growth | Learn through iterative implementation |
@@ -468,6 +630,8 @@ My approach to building software:
 - Data Structures and Algorithms
 - Agentic AI and reliable LLM workflows
 - Advanced Machine Learning
+- High-Performance Computing and GPU Programming
+- Parallel Algorithms and Performance Engineering
 - Computer Vision
 - Backend Engineering and REST APIs
 - Software Testing and System Design
