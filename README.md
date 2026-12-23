@@ -4,7 +4,7 @@
 
 ### Building ideas into intelligent applications
 
-**AI & ML · Agentic AI · High-Performance Computing · Software Engineering · Computer Vision**
+**Software Engineering · AI/ML · Agentic AI · High-Performance Computing · Computer Vision**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Build.+Test.+Evaluate.+Improve.;Engineering+intelligent+systems;From+algorithms+to+applications;Learning+by+building" alt="Developer introduction"/>
 
@@ -26,18 +26,16 @@ Manipal Institute of Technology, Manipal
 
 I'm a Computer Science undergraduate specialising in
 Artificial Intelligence and Machine Learning at
-Manipal Institute of Technology.
+Manipal Institute of Technology, Manipal.
 
-I enjoy building applications that connect intelligent
-algorithms with practical software engineering.
+I build software that brings together intelligent systems,
+algorithmic problem-solving and practical engineering.
+My work spans agentic AI, backend development, computer
+vision, machine learning and heterogeneous computing.
 
-My interests span agentic AI, machine learning,
-high-performance computing, GPU programming,
-computer vision, data science and full-stack development.
-
-I particularly enjoy developing systems that combine
-algorithmic efficiency, intelligent decision-making
-and practical software engineering.
+I especially enjoy taking projects beyond a working demo:
+testing correctness, measuring performance, understanding
+failure cases and documenting trade-offs.
 
 ```python
 class Developer:
@@ -46,13 +44,13 @@ class Developer:
         self.education = "B.Tech CSE (AI & ML)"
         self.university = "MIT Manipal"
         self.interests = [
-            "Agentic AI",
             "Software Engineering",
+            "Agentic AI",
             "Machine Learning",
+            "Computer Vision",
             "High-Performance Computing",
             "GPU Programming",
-            "Computer Vision",
-            "Data Science"
+            "Backend Development"
         ]
 
     def approach(self):
@@ -61,10 +59,10 @@ class Developer:
     def current_focus(self):
         return [
             "Reliable AI systems",
-            "Parallel algorithms",
-            "Performance engineering",
             "Data structures and algorithms",
             "Backend engineering",
+            "Parallel algorithms",
+            "Performance engineering",
             "System design"
         ]
 ```
@@ -202,8 +200,12 @@ bioinformatics application.
 |---|---:|
 | Core reference correctness tests | **2048/2048** |
 | Compact traceback validation | 900/900 |
-| GPU kernel speedup from length-aware optimization | **Up to 1.50x** |
+| Peak GPU speedup vs. V2 implementation | **1.71x** |
+| Peak GPU speedup vs. scalar CPU baseline | **5.64x** |
+| Peak GPU throughput | **1.5389 GCUPS** |
+| Peak AVX2 SIMD speedup | **2.33x** |
 | GPU DP workspace reduction | **Up to 82.55%** |
+| Compact traceback RSS reduction | **92.48%** |
 | ML regression models evaluated | 4 |
 | Initial runtime benchmark measurements | 192 |
 | Initial workload configurations | 24 |
@@ -271,7 +273,7 @@ remains the default execution strategy.
 
 **Technology Stack**
 
-`C++` `CUDA` `OpenMP` `AVX2 SIMD` `Python`
+`CUDA` `OpenMP` `AVX2 SIMD` `Python`
 `Scikit-learn` `Biopython` `Parasail`
 `FastAPI` `Streamlit` `Plotly`
 
@@ -283,9 +285,109 @@ remains the default execution strategy.
 
 </div>
 
+### Automated Chart Classification
+
+**Computer Vision for Chart-Type Recognition**
+
+A computer-vision pipeline that classifies chart and
+visualisation images across five categories: bar, line,
+pie, scatter and table/KPI card.
+
+**Engineering Highlights**
+
+- Image resizing, grayscale conversion, denoising and edge processing.
+- Contour- and shape-based feature extraction.
+- HOG descriptors and colour-histogram features.
+- Random Forest and SVM model experiments, with a MobileNet baseline.
+- Evaluation workflow and a Streamlit interface for interactive predictions.
+
+**Evaluation Notes**
+
+The synthetic validation set produced strong model scores (up to 1.00
+for the tested SVM configuration). A later project iteration was reported
+at approximately 93% accuracy. Synthetic validation performance should
+not be interpreted as equivalent to generalisation on arbitrary
+real-world chart screenshots; performance depends on the test set.
+
+**Technology Stack**
+
+`Python` `OpenCV` `Scikit-learn` `HOG` `MobileNet` `Streamlit`
+
 ---
 
-## `03 / PROJECT COLLECTION`
+### QueryGuard
+
+**Guarded Natural-Language-to-SQL Engine**
+
+A natural-language database query application that translates user
+questions into SQLite queries, inspects database schemas and applies
+safety checks before execution.
+
+**Engineering Highlights**
+
+- SQLite schema introspection across related tables.
+- Natural-language-to-SQL generation with an LLM integration.
+- SQL safety validation for destructive and multi-statement operations.
+- Automatic row limiting for query results.
+- Self-correction flow for malformed or unsuccessful SQL.
+- Tabular result display and CSV export.
+- Explicit force mode for operations requiring elevated permission.
+
+**Validation**
+
+The safety test suite passed **10/10 tests**, covering destructive
+commands, updates, multi-statement input, existing limits, forced
+operations and data-integrity checks.
+
+**Technology Stack**
+
+`Python` `SQLite` `SQL` `LLM Integration` `pytest`
+
+---
+
+## `03 / ADDITIONAL PROJECTS`
+
+### CiteGuard
+
+**Evidence-Grounded Scientific Document Intelligence**
+
+A Retrieval-Augmented Generation (RAG) platform for scientific PDF question answering. CiteGuard combines document-aware retrieval with citation validation, semantic evidence checks and explicit abstention so that answers can be traced back to source material.
+
+**Engineering Highlights**
+
+- Scientific PDF parsing, metadata-preserving chunking and multi-document management.
+- BM25, dense embeddings, FAISS, hybrid retrieval and cross-encoder reranking profiles.
+- Structured Gemini generation with deterministic citation-ID and quotation validation.
+- Semantic evidence verification, ambiguity handling, abstention and conflict reporting.
+- Original-page evidence highlighting and bounded conversational query rewriting.
+- Audited scientific table evidence with deterministic local numerical calculations.
+- FastAPI backend, Streamlit research workspace and isolated user workspaces.
+- Docker Compose services and GitHub Actions smoke-test workflow.
+
+**Selected Development Results**
+
+| Evaluation | Recorded Result |
+|---|---:|
+| Selected V3 regression suite | **147/147 passed** |
+| Docker CI smoke test | **Passed** |
+| EfficientNet numerical benchmark | **12/12 outcomes agreed** |
+| Audited EfficientNet table cells | **32/32 matched reference and PDF coordinates** |
+| Synthetic PDF conflict benchmark | 5/6 strict passes |
+
+The numerical results apply to the supported EfficientNet table scope. The conflict benchmark used a small synthetic PDF corpus. CiteGuard V3 is a release candidate; its full comparative benchmark and production security validation remain incomplete.
+
+**Technology Stack**
+
+`Python` `FastAPI` `Streamlit` `Gemini` `BM25` `Sentence Transformers` `FAISS` `PyTorch` `SQLite` `PyMuPDF` `Docker` `GitHub Actions` `pytest`
+
+<div align="left">
+
+<a href="https://github.com/codewithtrisha09/CiteGuard"><img src="https://img.shields.io/badge/Explore_CiteGuard-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="CiteGuard repository"/></a>
+<a href="https://github.com/codewithtrisha09/CiteGuard/actions/workflows/docker-ci.yml"><img src="https://img.shields.io/badge/Docker_CI-0891B2?style=for-the-badge&logo=githubactions&logoColor=white" alt="CiteGuard Docker CI"/></a>
+
+</div>
+
+---
 
 ### Full-Stack Development & Applied AI
 
@@ -534,7 +636,7 @@ communicate insights from datasets.
 
 <div align="left">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" alt="Programming languages"/>
 
 <img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 
@@ -550,7 +652,6 @@ communicate insights from datasets.
 
 ### High-Performance Computing & Systems Engineering
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![OpenMP](https://img.shields.io/badge/OpenMP-334155?style=for-the-badge)
 ![AVX2](https://img.shields.io/badge/AVX2_SIMD-0071C5?style=for-the-badge&logo=intel&logoColor=white)
@@ -628,13 +729,13 @@ My approach to building software:
 ## `06 / CURRENT LEARNING`
 
 - Data Structures and Algorithms
-- Agentic AI and reliable LLM workflows
+- Reliable agentic AI and LLM workflows
 - Advanced Machine Learning
-- High-Performance Computing and GPU Programming
-- Parallel Algorithms and Performance Engineering
 - Computer Vision
-- Backend Engineering and REST APIs
-- Software Testing and System Design
+- High-Performance Computing and GPU programming
+- Parallel algorithms and performance engineering
+- Backend engineering, REST APIs and databases
+- Software testing and system design
 
 ---
 
@@ -658,10 +759,8 @@ B.Tech in Computer Science and Engineering
 | Databases and SQL for Data Science with Python | IBM |
 | Breast Cancer Prediction Guided Project | Coursera |
 
-### Community & Leadership
+### Community & Contributions
 
-- Management Committee Member — Finova, MIT Manipal.
-- Previously Working Committee Member — Finova.
 - GirlScript Summer of Code contributor.
 
 ---
